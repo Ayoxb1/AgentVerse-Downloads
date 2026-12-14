@@ -41,4 +41,4 @@ cb7503942a6043ed480fe5c368d913740e9eddce5c2ce6cc5445b6a8a50c9936
 
 ## Página de descarga
 
-`index.html` es la página de presentación y descarga. Lee la última versión publicada en Releases y actualiza el enlace, el tamaño y el SHA-256 solos.
+La página de presentación y descarga está en `web/` (React + Vite + Motion) y se publica sola en GitHub Pages con `.github/workflows/pages.yml`. Lee la última versión publicada en Releases y actualiza enlaces, tamaños y SHA-256 solos. El `index.html` de la raíz es la versión anterior, que se puede borrar cuando Pages use GitHub Actions.
